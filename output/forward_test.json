@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:50:58+00:00",
+ "updated": "2026-12-06T13:15:21+00:00",
  "stats": {
   "n": 33,
   "status": "UNVERIFIABLE",
@@ -203,9 +203,9 @@
  },
  "counts": {
   "CLOSED": 33,
-  "OPEN": 1,
+  "OPEN": 2,
   "WAITING": 1,
-  "CANCELLED": 38
+  "CANCELLED": 39
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1553,7 +1553,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1429,
+   "r": -0.1571,
    "fill_time": "2026-12-05 04:12:37+00:00",
    "exit_time": null,
    "reason": ""
@@ -1589,6 +1589,44 @@
    "tp1": 0.0502,
    "tp2": 0.0497,
    "score": 7.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "a168be38259c",
+   "asof": "2026-12-06T13:13:08+00:00",
+   "symbol": "HBAR/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.0503,
+   "stop": 0.050917287179716234,
+   "tp1": 0.04937406923042564,
+   "tp2": 0.04844813846085129,
+   "score": 7.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.0815,
+   "fill_time": "2026-12-06 13:13:08+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "e39956499186",
+   "asof": "2026-12-06T13:13:08+00:00",
+   "symbol": "ZEC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 849.85,
+   "stop": 866.5488107010823,
+   "tp1": 742.05,
+   "tp2": 733.7005946494588,
+   "score": 6.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
