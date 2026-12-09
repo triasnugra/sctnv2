@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-08T16:33:48+00:00",
+ "updated": "2026-12-09T02:30:00+00:00",
  "stats": {
-  "n": 38,
+  "n": 43,
   "status": "UNVERIFIABLE",
-  "wins": 14,
-  "losses": 24,
-  "win_rate": 0.3684210526315789,
-  "avg_r": 0.304878947368421,
-  "std_r": 2.039412892616852,
-  "total_r": 11.585399999999998,
-  "profit_factor": 1.4500827486538772,
-  "sqn": 0.9215397525298582,
-  "ci_low": -0.34356050974848074,
-  "ci_high": 0.9533184044853228,
+  "wins": 15,
+  "losses": 28,
+  "win_rate": 0.3488372093023256,
+  "avg_r": 0.2016279069767441,
+  "std_r": 1.9693491833266452,
+  "total_r": 8.669999999999996,
+  "profit_factor": 1.287343941086206,
+  "sqn": 0.6713703267951044,
+  "ci_low": -0.387005045511528,
+  "ci_high": 0.7902608594650162,
   "max_drawdown_r": 13.5522,
-  "weeks": 2.5449074074074076,
+  "weeks": 2.6967824074074076,
   "best_r": 6.6047,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,18 +31,18 @@
  },
  "by_trigger": {
   "breakout_retest": {
-   "n": 7,
-   "win_rate": 0.42857142857142855,
-   "avg_r": 0.1508571428571428,
-   "profit_factor": 1.2309913378248314,
-   "total_r": 1.0559999999999996
+   "n": 8,
+   "win_rate": 0.375,
+   "avg_r": -0.010862500000000053,
+   "profit_factor": 0.9847930702598651,
+   "total_r": -0.08690000000000042
   },
   "deviation_reclaim": {
-   "n": 29,
-   "win_rate": 0.3793103448275862,
-   "avg_r": 0.4346241379310345,
-   "profit_factor": 1.660097516012632,
-   "total_r": 12.6041
+   "n": 33,
+   "win_rate": 0.36363636363636365,
+   "avg_r": 0.32823030303030304,
+   "profit_factor": 1.4839056992364976,
+   "total_r": 10.8316
   },
   "fib_075": {
    "n": 2,
@@ -61,11 +61,11 @@
    "total_r": 1.274
   },
   "SOL/USDT": {
-   "n": 2,
-   "win_rate": 0.5,
-   "avg_r": -0.13269999999999998,
-   "profit_factor": 0.7610946079755154,
-   "total_r": -0.26539999999999997
+   "n": 3,
+   "win_rate": 0.3333333333333333,
+   "avg_r": -0.4613333333333333,
+   "profit_factor": 0.37923301188607317,
+   "total_r": -1.384
   },
   "BTC/USDT": {
    "n": 4,
@@ -75,11 +75,11 @@
    "total_r": 8.5275
   },
   "ETH/USDT": {
-   "n": 1,
-   "win_rate": 1.0,
-   "avg_r": 2.2627,
-   "profit_factor": null,
-   "total_r": 2.2627
+   "n": 2,
+   "win_rate": 0.5,
+   "avg_r": 0.57835,
+   "profit_factor": 2.0458408679927667,
+   "total_r": 1.1567
   },
   "DOGE/USDT": {
    "n": 1,
@@ -145,11 +145,11 @@
    "total_r": -1.032
   },
   "BNB/USDT": {
-   "n": 2,
-   "win_rate": 0.5,
-   "avg_r": -0.1643,
-   "profit_factor": 0.7124857817831831,
-   "total_r": -0.3286
+   "n": 3,
+   "win_rate": 0.3333333333333333,
+   "avg_r": -0.4905,
+   "profit_factor": 0.35624289089159156,
+   "total_r": -1.4715
   },
   "UNI/USDT": {
    "n": 2,
@@ -166,11 +166,11 @@
    "total_r": -1.1429
   },
   "ENA/USDT": {
-   "n": 1,
+   "n": 2,
    "win_rate": 0.0,
-   "avg_r": -1.0895,
+   "avg_r": -1.07715,
    "profit_factor": 0.0,
-   "total_r": -1.0895
+   "total_r": -2.1543
   },
   "ZEC/USDT": {
    "n": 4,
@@ -220,13 +220,20 @@
    "avg_r": -1.1153,
    "profit_factor": 0.0,
    "total_r": -1.1153
+  },
+  "FF/USDT": {
+   "n": 1,
+   "win_rate": 1.0,
+   "avg_r": 1.5169,
+   "profit_factor": null,
+   "total_r": 1.5169
   }
  },
  "counts": {
-  "CLOSED": 38,
+  "CLOSED": 43,
   "OPEN": 1,
-  "WAITING": 6,
-  "CANCELLED": 41
+  "WAITING": 1,
+  "CANCELLED": 42
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1743,11 +1750,11 @@
    "tp1": 1396.7842443731781,
    "tp2": 1376.7384887463563,
    "score": 7.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.106,
+   "fill_time": "2026-12-08 17:15:00+00:00",
+   "exit_time": "2026-12-08 18:00:00+00:00",
    "reason": ""
   },
   {
@@ -1762,11 +1769,11 @@
    "tp1": 58.194789810998785,
    "tp2": 57.449579621997565,
    "score": 7.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1186,
+   "fill_time": "2026-12-08 16:45:00+00:00",
+   "exit_time": "2026-12-08 17:15:00+00:00",
    "reason": ""
   },
   {
@@ -1783,7 +1790,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.0289,
+   "r": -0.0912,
    "fill_time": "2026-12-08 16:31:11+00:00",
    "exit_time": null,
    "reason": ""
@@ -1800,11 +1807,11 @@
    "tp1": 437.35,
    "tp2": 434.95991000000004,
    "score": 7.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-12-08 18:00:00+00:00",
+   "exit_time": "2026-12-08 18:00:00+00:00",
    "reason": ""
   },
   {
@@ -1819,11 +1826,11 @@
    "tp1": 0.0895,
    "tp2": 0.0881,
    "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.0648,
+   "fill_time": "2026-12-08 17:15:00+00:00",
+   "exit_time": "2026-12-08 17:30:00+00:00",
    "reason": ""
   },
   {
@@ -1838,12 +1845,12 @@
    "tp1": 35.0,
    "tp2": 34.41,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "f7beef741f0a",
@@ -1856,6 +1863,25 @@
    "stop": 0.048813213079491685,
    "tp1": 0.04706,
    "tp2": 0.04527,
+   "score": 6.0,
+   "status": "CLOSED",
+   "outcome": "TP1_BE",
+   "r": 1.5169,
+   "fill_time": "2026-12-08 16:45:00+00:00",
+   "exit_time": "2026-12-08 18:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "8048e38a712c",
+   "asof": "2026-12-09T02:27:54+00:00",
+   "symbol": "STRK/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 0.0487,
+   "stop": 0.0490409,
+   "tp1": 0.04719,
+   "tp2": 0.04579,
    "score": 6.0,
    "status": "WAITING",
    "outcome": "",
