@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:24:19+00:00",
+ "updated": "2026-12-10T06:47:02+00:00",
  "stats": {
   "n": 44,
   "status": "UNVERIFIABLE",
@@ -238,9 +238,9 @@
  },
  "counts": {
   "CLOSED": 44,
-  "OPEN": 0,
-  "WAITING": 4,
-  "CANCELLED": 43
+  "OPEN": 2,
+  "WAITING": 3,
+  "CANCELLED": 46
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1928,12 +1928,12 @@
    "tp1": 2.713,
    "tp2": 2.6806812613982682,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "9b7a01e570db",
@@ -1947,12 +1947,12 @@
    "tp1": 0.0484,
    "tp2": 0.04818557763880656,
    "score": 8.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "e9744c93ea30",
@@ -1966,10 +1966,86 @@
    "tp1": 3723.41,
    "tp2": 3695.565,
    "score": 7.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "239c5c8aceaf",
+   "asof": "2026-12-10T06:44:52+00:00",
+   "symbol": "XAUT/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 3781.87,
+   "stop": 3808.34309,
+   "tp1": 3723.41,
+   "tp2": 3680.875,
+   "score": 10.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
    "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "0b8b793147d5",
+   "asof": "2026-12-10T06:44:52+00:00",
+   "symbol": "SUI/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 0.6051,
+   "stop": 0.6093356999999999,
+   "tp1": 0.58,
+   "tp2": 0.5694,
+   "score": 8.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "3a2ae5e21cc0",
+   "asof": "2026-12-10T06:44:52+00:00",
+   "symbol": "TAO/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 152.1,
+   "stop": 153.16469999999998,
+   "tp1": 150.50295,
+   "tp2": 148.9059,
+   "score": 10.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-10 06:44:52+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "04ba29c9aa6a",
+   "asof": "2026-12-10T06:44:52+00:00",
+   "symbol": "LTC/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 36.03,
+   "stop": 36.28221,
+   "tp1": 34.41,
+   "tp2": 34.283894999999994,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-10 06:44:52+00:00",
    "exit_time": null,
    "reason": ""
   }
