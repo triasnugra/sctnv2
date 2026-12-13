@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:59:35+00:00",
+ "updated": "2026-12-13T13:10:41+00:00",
  "stats": {
   "n": 50,
   "status": "UNVERIFIABLE",
@@ -253,7 +253,7 @@
  "counts": {
   "CLOSED": 50,
   "OPEN": 0,
-  "WAITING": 0,
+  "WAITING": 1,
   "CANCELLED": 52
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -2195,6 +2195,25 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "a6fc46f09a77",
+   "asof": "2026-12-13T13:07:44+00:00",
+   "symbol": "DOGE/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.0484,
+   "stop": 0.0487388,
+   "tp1": 0.04787,
+   "tp2": 0.0473836,
+   "score": 9.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
   }
  ]
 }
