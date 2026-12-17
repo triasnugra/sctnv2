@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-16T18:52:44+00:00",
+ "updated": "2026-12-17T00:54:14+00:00",
  "stats": {
-  "n": 58,
+  "n": 64,
   "status": "UNVERIFIABLE",
-  "wins": 19,
-  "losses": 39,
-  "win_rate": 0.3275862068965517,
-  "avg_r": 0.17765517241379306,
-  "std_r": 2.0433467585065177,
-  "total_r": 10.303999999999997,
-  "profit_factor": 1.2440734494324537,
-  "sqn": 0.6621399322234838,
-  "ci_low": -0.3482217925379437,
-  "ci_high": 0.7035321373655298,
+  "wins": 20,
+  "losses": 44,
+  "win_rate": 0.3125,
+  "avg_r": 0.08392812499999996,
+  "std_r": 1.9768503066120064,
+  "total_r": 5.371399999999998,
+  "profit_factor": 1.1122615325452692,
+  "sqn": 0.33964382520733744,
+  "ci_low": -0.4004002001199416,
+  "ci_high": 0.5682564501199415,
   "max_drawdown_r": 13.5522,
-  "weeks": 3.697602513227513,
+  "weeks": 3.8534060846560845,
   "best_r": 6.784,
   "worst_r": -1.1429,
   "readiness": {
    "trades": false,
    "weeks": false,
    "ci_lower_positive": false,
-   "profit_factor": true
+   "profit_factor": false
   },
   "targets": {
    "min_trades": 150,
@@ -31,18 +31,18 @@
  },
  "by_trigger": {
   "breakout_retest": {
-   "n": 13,
-   "win_rate": 0.46153846153846156,
-   "avg_r": 0.7104230769230769,
-   "profit_factor": 2.154394210217117,
-   "total_r": 9.2355
+   "n": 14,
+   "win_rate": 0.42857142857142855,
+   "avg_r": 0.5780428571428572,
+   "profit_factor": 1.8850949339399774,
+   "total_r": 8.092600000000001
   },
   "deviation_reclaim": {
-   "n": 40,
-   "win_rate": 0.3,
-   "avg_r": 0.07833999999999998,
-   "profit_factor": 1.1041696446676883,
-   "total_r": 3.133599999999999
+   "n": 45,
+   "win_rate": 0.28888888888888886,
+   "avg_r": -0.014580000000000027,
+   "profit_factor": 0.9810206773659789,
+   "total_r": -0.6561000000000012
   },
   "fib_075": {
    "n": 5,
@@ -75,11 +75,11 @@
    "total_r": 7.3846
   },
   "ETH/USDT": {
-   "n": 2,
-   "win_rate": 0.5,
-   "avg_r": 0.57835,
-   "profit_factor": 2.0458408679927667,
-   "total_r": 1.1567
+   "n": 3,
+   "win_rate": 0.3333333333333333,
+   "avg_r": 0.004600000000000011,
+   "profit_factor": 1.0061363333185114,
+   "total_r": 0.013800000000000034
   },
   "DOGE/USDT": {
    "n": 1,
@@ -110,11 +110,11 @@
    "total_r": -4.5716
   },
   "HYPE/USDT": {
-   "n": 2,
+   "n": 3,
    "win_rate": 1.0,
-   "avg_r": 2.2641,
+   "avg_r": 1.742,
    "profit_factor": null,
-   "total_r": 4.5282
+   "total_r": 5.226
   },
   "AAVE/USDT": {
    "n": 1,
@@ -152,11 +152,11 @@
    "total_r": -1.4715
   },
   "UNI/USDT": {
-   "n": 2,
-   "win_rate": 0.5,
-   "avg_r": 0.7741499999999999,
-   "profit_factor": 2.354711698311313,
-   "total_r": 1.5482999999999998
+   "n": 3,
+   "win_rate": 0.3333333333333333,
+   "avg_r": 0.13513333333333324,
+   "profit_factor": 1.1773558491556566,
+   "total_r": 0.40539999999999976
   },
   "ADA/USDT": {
    "n": 2,
@@ -166,11 +166,11 @@
    "total_r": 1.1484999999999999
   },
   "ENA/USDT": {
-   "n": 2,
+   "n": 3,
    "win_rate": 0.0,
-   "avg_r": -1.07715,
+   "avg_r": -1.0783666666666667,
    "profit_factor": 0.0,
-   "total_r": -2.1543
+   "total_r": -3.2351
   },
   "ZEC/USDT": {
    "n": 4,
@@ -262,12 +262,26 @@
    "avg_r": 2.5328,
    "profit_factor": null,
    "total_r": 2.5328
+  },
+  "NVDAB/USDT": {
+   "n": 1,
+   "win_rate": 0.0,
+   "avg_r": -1.1209,
+   "profit_factor": 0.0,
+   "total_r": -1.1209
+  },
+  "TRUMP/USDT": {
+   "n": 1,
+   "win_rate": 0.0,
+   "avg_r": -1.1429,
+   "profit_factor": 0.0,
+   "total_r": -1.1429
   }
  },
  "counts": {
-  "CLOSED": 58,
-  "OPEN": 2,
-  "WAITING": 7,
+  "CLOSED": 64,
+  "OPEN": 3,
+  "WAITING": 2,
   "CANCELLED": 63
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -2490,7 +2504,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.6452,
+   "r": 1.1696,
    "fill_time": "2026-12-15 18:00:00+00:00",
    "exit_time": null,
    "reason": "TP1 tercapai, sisa berjalan"
@@ -2509,7 +2523,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.672,
+   "r": 1.4209,
    "fill_time": "2026-12-15 18:00:00+00:00",
    "exit_time": null,
    "reason": "TP1 tercapai, sisa berjalan"
@@ -2610,25 +2624,6 @@
    "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
-   "signal_id": "3c97e894b9ca",
-   "asof": "2026-12-16T18:49:57+00:00",
-   "symbol": "ENA/USDT",
-   "direction": "SHORT",
-   "trigger": "deviation_reclaim",
-   "tf": "1h",
-   "entry": 0.0974,
-   "stop": 0.09860596009098935,
-   "tp1": 0.0954,
-   "tp2": 0.09378211972703196,
-   "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
-   "reason": ""
-  },
-  {
    "signal_id": "4905c43cad6d",
    "asof": "2026-12-16T18:49:57+00:00",
    "symbol": "ETH/USDT",
@@ -2640,11 +2635,11 @@
    "tp1": 1304.55,
    "tp2": 1299.76676,
    "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-12-17 00:30:00+00:00",
+   "exit_time": "2026-12-17 00:30:00+00:00",
    "reason": ""
   },
   {
@@ -2659,10 +2654,10 @@
    "tp1": 2.119,
    "tp2": 2.1021760285996507,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "OPEN",
    "outcome": "",
-   "r": null,
-   "fill_time": null,
+   "r": -0.0076,
+   "fill_time": "2026-12-16 22:30:00+00:00",
    "exit_time": null,
    "reason": ""
   },
@@ -2678,11 +2673,11 @@
    "tp1": 121.32,
    "tp2": 120.19136326361529,
    "score": 9.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1209,
+   "fill_time": "2026-12-16 19:45:00+00:00",
+   "exit_time": "2026-12-16 20:45:00+00:00",
    "reason": ""
   },
   {
@@ -2697,11 +2692,30 @@
    "tp1": 62.87,
    "tp2": 61.102999999999994,
    "score": 7.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "TP1_BE",
+   "r": 0.6978,
+   "fill_time": "2026-12-16 19:00:00+00:00",
+   "exit_time": "2026-12-16 23:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "3c97e894b9ca",
+   "asof": "2026-12-16T18:49:57+00:00",
+   "symbol": "ENA/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.0974,
+   "stop": 0.09860596009098935,
+   "tp1": 0.0954,
+   "tp2": 0.09378211972703196,
+   "score": 6.0,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.0808,
+   "fill_time": "2026-12-16 19:00:00+00:00",
+   "exit_time": "2026-12-16 19:00:00+00:00",
    "reason": ""
   },
   {
@@ -2716,11 +2730,11 @@
    "tp1": 0.777,
    "tp2": 0.768,
    "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-12-16 19:00:00+00:00",
+   "exit_time": "2026-12-16 19:00:00+00:00",
    "reason": ""
   },
   {
@@ -2734,6 +2748,44 @@
    "stop": 3.7470470000000002,
    "tp1": 3.676,
    "tp2": 3.642859,
+   "score": 6.0,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-12-16 19:00:00+00:00",
+   "exit_time": "2026-12-16 19:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "1536efa605ae",
+   "asof": "2026-12-17T00:51:51+00:00",
+   "symbol": "WLD/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 0.1941,
+   "stop": 0.19545869999999999,
+   "tp1": 0.1869,
+   "tp2": 0.18622065000000002,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "30fc3bcacaba",
+   "asof": "2026-12-17T00:51:51+00:00",
+   "symbol": "FF/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.04183,
+   "stop": 0.04268707603655375,
+   "tp1": 0.03998,
+   "tp2": 0.03688,
    "score": 6.0,
    "status": "WAITING",
    "outcome": "",
