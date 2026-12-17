@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T07:06:22+00:00",
+ "updated": "2026-12-17T14:15:13+00:00",
  "stats": {
-  "n": 68,
+  "n": 69,
   "status": "UNVERIFIABLE",
-  "wins": 22,
+  "wins": 23,
   "losses": 46,
-  "win_rate": 0.3235294117647059,
-  "avg_r": 0.07215882352941164,
-  "std_r": 1.9326902223565539,
-  "total_r": 4.906799999999992,
-  "profit_factor": 1.0980240565274457,
-  "sqn": 0.30788012252610364,
-  "ci_low": -0.38721248292982735,
-  "ci_high": 0.5315301299886507,
+  "win_rate": 0.3333333333333333,
+  "avg_r": 0.13613623188405785,
+  "std_r": 1.9906745701166533,
+  "total_r": 9.393399999999993,
+  "profit_factor": 1.1876536994751994,
+  "sqn": 0.5680649611702212,
+  "ci_low": -0.33357591854163693,
+  "ci_high": 0.6058483823097526,
   "max_drawdown_r": 13.5522,
-  "weeks": 3.8893088624338623,
+  "weeks": 3.926188822751323,
   "best_r": 6.784,
   "worst_r": -1.1429,
   "readiness": {
@@ -38,11 +38,11 @@
    "total_r": 6.949700000000001
   },
   "deviation_reclaim": {
-   "n": 48,
-   "win_rate": 0.3125,
-   "avg_r": 0.0004624999999999768,
-   "profit_factor": 1.0006229620442133,
-   "total_r": 0.022199999999998887
+   "n": 49,
+   "win_rate": 0.32653061224489793,
+   "avg_r": 0.09201632653061223,
+   "profit_factor": 1.1265230299526885,
+   "total_r": 4.508799999999999
   },
   "fib_075": {
    "n": 5,
@@ -138,11 +138,11 @@
    "total_r": -1.6056000000000001
   },
   "INIT/USDT": {
-   "n": 1,
-   "win_rate": 0.0,
-   "avg_r": -1.032,
-   "profit_factor": 0.0,
-   "total_r": -1.032
+   "n": 2,
+   "win_rate": 0.5,
+   "avg_r": 1.7273,
+   "profit_factor": 4.3474806201550384,
+   "total_r": 3.4546
   },
   "BNB/USDT": {
    "n": 3,
@@ -286,9 +286,9 @@
   }
  },
  "counts": {
-  "CLOSED": 68,
-  "OPEN": 0,
-  "WAITING": 1,
+  "CLOSED": 69,
+  "OPEN": 1,
+  "WAITING": 0,
   "CANCELLED": 64
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -2813,10 +2813,29 @@
    "tp1": 0.19366,
    "tp2": 0.21557,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 4.4866,
+   "fill_time": "2026-12-17 07:15:00+00:00",
+   "exit_time": "2026-12-17 13:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "6e76b30e1fa7",
+   "asof": "2026-12-17T14:13:23+00:00",
+   "symbol": "NVDAB/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 129.69,
+   "stop": 130.92122965759586,
+   "tp1": 123.25,
+   "tp2": 122.63438517120207,
+   "score": 7.0,
+   "status": "OPEN",
    "outcome": "",
-   "r": null,
-   "fill_time": null,
+   "r": -0.1053,
+   "fill_time": "2026-12-17 14:13:23+00:00",
    "exit_time": null,
    "reason": ""
   }
