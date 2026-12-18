@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:33:00+00:00",
+ "updated": "2026-12-18T05:02:36+00:00",
  "stats": {
   "n": 70,
   "status": "UNVERIFIABLE",
@@ -287,9 +287,9 @@
  },
  "counts": {
   "CLOSED": 70,
-  "OPEN": 1,
-  "WAITING": 5,
-  "CANCELLED": 64
+  "OPEN": 2,
+  "WAITING": 4,
+  "CANCELLED": 67
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -2853,7 +2853,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.0574,
+   "r": 1.9919,
    "fill_time": "2026-12-17 19:39:44+00:00",
    "exit_time": null,
    "reason": ""
@@ -2889,12 +2889,12 @@
    "tp1": 1452.98,
    "tp2": 1366.64,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "445c6eca1a67",
@@ -2927,12 +2927,12 @@
    "tp1": 91.08,
    "tp2": 89.69,
    "score": 9.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "761858b513f5",
@@ -2946,10 +2946,67 @@
    "tp1": 4.019,
    "tp2": 3.902,
    "score": 7.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "27052fe24e19",
+   "asof": "2026-12-18T05:00:35+00:00",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 45055.0,
+   "stop": 45672.14669018575,
+   "tp1": 44129.279964721376,
+   "tp2": 43203.55992944275,
+   "score": 8.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
    "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "6e9bd5159a46",
+   "asof": "2026-12-18T05:00:35+00:00",
+   "symbol": "BNB/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 437.95,
+   "stop": 442.0492107109787,
+   "tp1": 431.0,
+   "tp2": 427.03,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "a342e3f9dcb1",
+   "asof": "2026-12-18T05:00:35+00:00",
+   "symbol": "TRX/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.2798,
+   "stop": 0.28175859999999997,
+   "tp1": 0.276,
+   "tp2": 0.2739242,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-18 05:00:35+00:00",
    "exit_time": null,
    "reason": ""
   }
