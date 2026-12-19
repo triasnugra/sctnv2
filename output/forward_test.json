@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-19T18:15:24+00:00",
+ "updated": "2026-12-19T22:01:30+00:00",
  "stats": {
-  "n": 77,
+  "n": 78,
   "status": "UNVERIFIABLE",
   "wins": 24,
-  "losses": 53,
-  "win_rate": 0.3116883116883117,
-  "avg_r": 0.031940259740259706,
-  "std_r": 1.9197118954114294,
-  "total_r": 2.4593999999999974,
-  "profit_factor": 1.0425153810117327,
-  "sqn": 0.14599828360430372,
-  "ci_low": -0.3968518297652612,
-  "ci_high": 0.4607323492457806,
+  "losses": 54,
+  "win_rate": 0.3076923076923077,
+  "avg_r": 0.016878205128205093,
+  "std_r": 1.9118389868387806,
+  "total_r": 1.3164999999999973,
+  "profit_factor": 1.0223172662577853,
+  "sqn": 0.07796905104002143,
+  "ci_low": -0.4074091449166402,
+  "ci_high": 0.4411655551730504,
   "max_drawdown_r": 13.5522,
-  "weeks": 4.157038690476191,
+  "weeks": 4.278348214285714,
   "best_r": 6.784,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,11 +31,11 @@
  },
  "by_trigger": {
   "breakout_retest": {
-   "n": 16,
-   "win_rate": 0.375,
-   "avg_r": 0.362925,
-   "profit_factor": 1.5080759471519816,
-   "total_r": 5.8068
+   "n": 17,
+   "win_rate": 0.35294117647058826,
+   "avg_r": 0.2743470588235294,
+   "profit_factor": 1.3709781337745286,
+   "total_r": 4.6639
   },
   "deviation_reclaim": {
    "n": 56,
@@ -145,11 +145,11 @@
    "total_r": 3.4546
   },
   "BNB/USDT": {
-   "n": 3,
-   "win_rate": 0.3333333333333333,
-   "avg_r": -0.4905,
-   "profit_factor": 0.35624289089159156,
-   "total_r": -1.4715
+   "n": 4,
+   "win_rate": 0.25,
+   "avg_r": -0.6536,
+   "profit_factor": 0.23749526059439438,
+   "total_r": -2.6144
   },
   "UNI/USDT": {
    "n": 3,
@@ -286,9 +286,9 @@
   }
  },
  "counts": {
-  "CLOSED": 77,
-  "OPEN": 3,
-  "WAITING": 2,
+  "CLOSED": 78,
+  "OPEN": 6,
+  "WAITING": 0,
   "CANCELLED": 71
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -3100,7 +3100,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.5744,
+   "r": -0.6555,
    "fill_time": "2026-12-18 17:38:15+00:00",
    "exit_time": null,
    "reason": ""
@@ -3138,7 +3138,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1006,
+   "r": -0.0365,
    "fill_time": "2026-12-18 21:50:34+00:00",
    "exit_time": null,
    "reason": ""
@@ -3157,7 +3157,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.2084,
+   "r": -0.08,
    "fill_time": "2026-12-19 07:43:36+00:00",
    "exit_time": null,
    "reason": ""
@@ -3174,11 +3174,11 @@
    "tp1": 434.865,
    "tp2": 429.56,
    "score": 8.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-12-19 18:45:00+00:00",
+   "exit_time": "2026-12-19 21:00:00+00:00",
    "reason": ""
   },
   {
@@ -3193,10 +3193,48 @@
    "tp1": 0.76205,
    "tp2": 0.7393,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "OPEN",
    "outcome": "",
-   "r": null,
-   "fill_time": null,
+   "r": -0.3408,
+   "fill_time": "2026-12-19 21:00:00+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "f441ce23ed87",
+   "asof": "2026-12-19T21:59:03+00:00",
+   "symbol": "XRP/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 0.7948,
+   "stop": 0.8003636,
+   "tp1": 0.76205,
+   "tp2": 0.7393,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-19 21:59:03+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "7c54053df737",
+   "asof": "2026-12-19T21:59:03+00:00",
+   "symbol": "FET/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.0902,
+   "stop": 0.0908314,
+   "tp1": 0.0889,
+   "tp2": 0.0801,
+   "score": 7.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-19 21:59:03+00:00",
    "exit_time": null,
    "reason": ""
   }
