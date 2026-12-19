@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:12:08+00:00",
+ "updated": "2026-12-19T07:46:20+00:00",
  "stats": {
   "n": 77,
   "status": "UNVERIFIABLE",
@@ -287,7 +287,7 @@
  },
  "counts": {
   "CLOSED": 77,
-  "OPEN": 2,
+  "OPEN": 3,
   "WAITING": 0,
   "CANCELLED": 71
  },
@@ -3100,27 +3100,8 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.4713,
+   "r": -0.6633,
    "fill_time": "2026-12-18 17:38:15+00:00",
-   "exit_time": null,
-   "reason": ""
-  },
-  {
-   "signal_id": "cbdd182b4a52",
-   "asof": "2026-12-18T21:50:34+00:00",
-   "symbol": "XAUT/USDT",
-   "direction": "LONG",
-   "trigger": "deviation_reclaim",
-   "tf": "1h",
-   "entry": 3641.89,
-   "stop": 3609.767165,
-   "tp1": 3680.535,
-   "tp2": 3728.05,
-   "score": 6.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": -0.1822,
-   "fill_time": "2026-12-18 21:50:34+00:00",
    "exit_time": null,
    "reason": ""
   },
@@ -3141,6 +3122,44 @@
    "r": -1.1429,
    "fill_time": "2026-12-18 21:50:34+00:00",
    "exit_time": "2026-12-18 22:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "cbdd182b4a52",
+   "asof": "2026-12-18T21:50:34+00:00",
+   "symbol": "XAUT/USDT",
+   "direction": "LONG",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 3641.89,
+   "stop": 3609.767165,
+   "tp1": 3680.535,
+   "tp2": 3728.05,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.0303,
+   "fill_time": "2026-12-18 21:50:34+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "e31e5fa87c9d",
+   "asof": "2026-12-19T07:43:36+00:00",
+   "symbol": "BNB/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 454.6,
+   "stop": 457.78220000000005,
+   "tp1": 434.865,
+   "tp2": 429.56,
+   "score": 7.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-19 07:43:36+00:00",
+   "exit_time": null,
    "reason": ""
   }
  ]
