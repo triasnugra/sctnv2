@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:04:19+00:00",
+ "updated": "2026-12-20T12:01:20+00:00",
  "stats": {
   "n": 79,
   "status": "UNVERIFIABLE",
@@ -294,7 +294,7 @@
  },
  "counts": {
   "CLOSED": 79,
-  "OPEN": 5,
+  "OPEN": 6,
   "WAITING": 0,
   "CANCELLED": 71
  },
@@ -3107,7 +3107,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.471,
+   "r": -0.4202,
    "fill_time": "2026-12-18 17:38:15+00:00",
    "exit_time": null,
    "reason": ""
@@ -3145,7 +3145,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1825,
+   "r": -0.2226,
    "fill_time": "2026-12-18 21:50:34+00:00",
    "exit_time": null,
    "reason": ""
@@ -3164,7 +3164,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.3027,
+   "r": 0.8942,
    "fill_time": "2026-12-19 07:43:36+00:00",
    "exit_time": null,
    "reason": ""
@@ -3202,7 +3202,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 2.053,
+   "r": 1.603,
    "fill_time": "2026-12-19 21:00:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -3240,8 +3240,27 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 2.2477,
+   "r": 1.7983,
    "fill_time": "2026-12-19 21:59:03+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "2a0cae01f604",
+   "asof": "2026-12-20T11:58:47+00:00",
+   "symbol": "BNB/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 452.1,
+   "stop": 455.2647,
+   "tp1": 434.865,
+   "tp2": 429.56,
+   "score": 7.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-20 11:58:47+00:00",
    "exit_time": null,
    "reason": ""
   }
