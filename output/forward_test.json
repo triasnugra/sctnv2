@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:07:43+00:00",
+ "updated": "2026-12-21T07:12:57+00:00",
  "stats": {
   "n": 83,
   "status": "UNVERIFIABLE",
@@ -294,9 +294,9 @@
  },
  "counts": {
   "CLOSED": 83,
-  "OPEN": 3,
-  "WAITING": 3,
-  "CANCELLED": 75
+  "OPEN": 5,
+  "WAITING": 2,
+  "CANCELLED": 76
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -3145,7 +3145,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.6864,
+   "r": -0.184,
    "fill_time": "2026-12-18 21:50:34+00:00",
    "exit_time": null,
    "reason": ""
@@ -3164,7 +3164,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.8369,
+   "r": 2.3397,
    "fill_time": "2026-12-19 07:43:36+00:00",
    "exit_time": null,
    "reason": ""
@@ -3284,25 +3284,6 @@
    "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
-   "signal_id": "33a1c4de6d34",
-   "asof": "2026-12-20T17:09:26+00:00",
-   "symbol": "BNB/USDT",
-   "direction": "SHORT",
-   "trigger": "deviation_reclaim",
-   "tf": "1h",
-   "entry": 453.62,
-   "stop": 458.23627225212687,
-   "tp1": 445.3,
-   "tp2": 434.865,
-   "score": 10.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 1.4441,
-   "fill_time": "2026-12-20 18:45:00+00:00",
-   "exit_time": null,
-   "reason": "TP1 tercapai, sisa berjalan"
-  },
-  {
    "signal_id": "bbe7208b2493",
    "asof": "2026-12-20T17:09:26+00:00",
    "symbol": "XRP/USDT",
@@ -3320,6 +3301,25 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "33a1c4de6d34",
+   "asof": "2026-12-20T17:09:26+00:00",
+   "symbol": "BNB/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 453.62,
+   "stop": 458.23627225212687,
+   "tp1": 445.3,
+   "tp2": 434.865,
+   "score": 10.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": 1.5827,
+   "fill_time": "2026-12-20 18:45:00+00:00",
+   "exit_time": null,
+   "reason": "TP1 tercapai, sisa berjalan"
   },
   {
    "signal_id": "e5e902775f88",
@@ -3371,10 +3371,10 @@
    "tp1": 0.0451,
    "tp2": 0.04484092585985061,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "OPEN",
    "outcome": "",
-   "r": null,
-   "fill_time": null,
+   "r": -0.1901,
+   "fill_time": "2026-12-21 02:15:00+00:00",
    "exit_time": null,
    "reason": ""
   },
@@ -3390,12 +3390,12 @@
    "tp1": 0.0786,
    "tp2": 0.07694284954156995,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "884167fce194",
@@ -3408,6 +3408,44 @@
    "stop": 0.5886922,
    "tp1": 0.5746,
    "tp2": 0.5453,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": 0.5414,
+   "fill_time": "2026-12-21 02:15:00+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "a4f0bdc79e95",
+   "asof": "2026-12-21T07:10:58+00:00",
+   "symbol": "SUI/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.5846,
+   "stop": 0.5896741908874447,
+   "tp1": 0.5746,
+   "tp2": 0.5453,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "37df494d407a",
+   "asof": "2026-12-21T07:10:58+00:00",
+   "symbol": "RESOLV/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 0.0103,
+   "stop": 0.010393441528589693,
+   "tp1": 0.00987,
+   "tp2": 0.00942,
    "score": 6.0,
    "status": "WAITING",
    "outcome": "",
