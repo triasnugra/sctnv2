@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:50:37+00:00",
+ "updated": "2026-12-22T00:24:28+00:00",
  "stats": {
   "n": 84,
   "status": "UNVERIFIABLE",
@@ -295,8 +295,8 @@
  "counts": {
   "CLOSED": 84,
   "OPEN": 5,
-  "WAITING": 1,
-  "CANCELLED": 78
+  "WAITING": 2,
+  "CANCELLED": 79
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -3164,7 +3164,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 4.5709,
+   "r": 4.0681,
    "fill_time": "2026-12-19 07:43:36+00:00",
    "exit_time": null,
    "reason": ""
@@ -3316,7 +3316,7 @@
    "score": 10.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 2.198,
+   "r": 2.0593,
    "fill_time": "2026-12-20 18:45:00+00:00",
    "exit_time": null,
    "reason": "TP1 tercapai, sisa berjalan"
@@ -3392,7 +3392,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.431,
+   "r": 1.5661,
    "fill_time": "2026-12-21 02:15:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -3411,7 +3411,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 3.552,
+   "r": 3.9918,
    "fill_time": "2026-12-21 02:15:00+00:00",
    "exit_time": null,
    "reason": "TP1 tercapai, sisa berjalan"
@@ -3466,12 +3466,12 @@
    "tp1": 0.047965,
    "tp2": 0.04746,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "dda1721421f4",
@@ -3487,8 +3487,46 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.102,
+   "r": -0.0267,
    "fill_time": "2026-12-21 17:48:41+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "6803cda9f4a6",
+   "asof": "2026-12-22T00:22:41+00:00",
+   "symbol": "BNB/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 445.3,
+   "stop": 448.4171,
+   "tp1": 434.865,
+   "tp2": 416.11,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "7cab577d0c36",
+   "asof": "2026-12-22T00:22:41+00:00",
+   "symbol": "MSTRB/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 60.69,
+   "stop": 61.11483,
+   "tp1": 57.69,
+   "tp2": 57.477585,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
    "exit_time": null,
    "reason": ""
   }
