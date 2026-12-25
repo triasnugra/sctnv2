@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:44:45+00:00",
+ "updated": "2026-12-25T23:53:25+00:00",
  "stats": {
   "n": 108,
   "status": "UNVERIFIABLE",
@@ -303,7 +303,7 @@
   "CLOSED": 108,
   "OPEN": 1,
   "WAITING": 1,
-  "CANCELLED": 97
+  "CANCELLED": 98
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -4178,7 +4178,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.3127,
+   "r": -0.1429,
    "fill_time": "2026-12-24 22:15:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -4233,6 +4233,25 @@
    "tp1": 4.492,
    "tp2": 4.4,
    "score": 6.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "323dd629dbb4",
+   "asof": "2026-12-25T23:51:50+00:00",
+   "symbol": "ADA/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 0.1325,
+   "stop": 0.1334275,
+   "tp1": 0.1284,
+   "tp2": 0.1239,
+   "score": 7.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
