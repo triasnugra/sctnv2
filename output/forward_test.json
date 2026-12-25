@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:27:18+00:00",
+ "updated": "2026-12-25T05:44:18+00:00",
  "stats": {
   "n": 106,
   "status": "UNVERIFIABLE",
@@ -3931,7 +3931,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.2511,
+   "r": -0.5649,
    "fill_time": "2026-12-24 07:30:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -4102,7 +4102,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.4849,
+   "r": -0.4092,
    "fill_time": "2026-12-24 11:20:36+00:00",
    "exit_time": null,
    "reason": ""
@@ -4125,25 +4125,6 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
-  },
-  {
-   "signal_id": "13bf6ab9f171",
-   "asof": "2026-12-24T18:38:03+00:00",
-   "symbol": "SNDKB/USDT",
-   "direction": "SHORT",
-   "trigger": "breakout_retest",
-   "tf": "1h",
-   "entry": 87.8,
-   "stop": 88.4146,
-   "tp1": 86.95,
-   "tp2": 85.9562,
-   "score": 8.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": -0.1591,
-   "fill_time": "2026-12-24 22:15:00+00:00",
-   "exit_time": null,
-   "reason": ""
   },
   {
    "signal_id": "a1301c4779dc",
@@ -4182,6 +4163,25 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "13bf6ab9f171",
+   "asof": "2026-12-24T18:38:03+00:00",
+   "symbol": "SNDKB/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 87.8,
+   "stop": 88.4146,
+   "tp1": 86.95,
+   "tp2": 85.9562,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": 0.0361,
+   "fill_time": "2026-12-24 22:15:00+00:00",
+   "exit_time": null,
+   "reason": ""
   }
  ]
 }
