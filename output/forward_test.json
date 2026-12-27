@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:39:25+00:00",
+ "updated": "2026-12-27T16:02:08+00:00",
  "stats": {
   "n": 112,
   "status": "UNVERIFIABLE",
@@ -301,7 +301,7 @@
  },
  "counts": {
   "CLOSED": 112,
-  "OPEN": 2,
+  "OPEN": 3,
   "WAITING": 0,
   "CANCELLED": 102
  },
@@ -4178,7 +4178,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1754,
+   "r": -0.2242,
    "fill_time": "2026-12-24 22:15:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -4406,8 +4406,27 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1429,
+   "r": 0.2311,
    "fill_time": "2026-12-27 08:37:52+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "e311d089c2a0",
+   "asof": "2026-12-27T16:00:06+00:00",
+   "symbol": "LINK/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 7.886,
+   "stop": 7.9452935821330275,
+   "tp1": 7.798,
+   "tp2": 7.565,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.133,
+   "fill_time": "2026-12-27 16:00:06+00:00",
    "exit_time": null,
    "reason": ""
   }
