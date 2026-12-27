@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T21:41:07+00:00",
+ "updated": "2026-12-27T01:23:21+00:00",
  "stats": {
-  "n": 108,
+  "n": 110,
   "status": "UNVERIFIABLE",
   "wins": 31,
-  "losses": 77,
-  "win_rate": 0.28703703703703703,
-  "avg_r": -0.04186018518518521,
-  "std_r": 1.9044255448007636,
-  "total_r": -4.520900000000003,
-  "profit_factor": 0.946592462294342,
-  "sqn": -0.2284278356366029,
-  "ci_low": -0.40103691482634324,
-  "ci_high": 0.31731654445597285,
-  "max_drawdown_r": 18.28580000000001,
-  "weeks": 4.951684854497355,
+  "losses": 79,
+  "win_rate": 0.2818181818181818,
+  "avg_r": -0.0617227272727273,
+  "std_r": 1.8925617857721242,
+  "total_r": -6.789500000000003,
+  "profit_factor": 0.9218858759493175,
+  "sqn": -0.3420514087492203,
+  "ci_low": -0.4154021519443594,
+  "ci_high": 0.2919566973989048,
+  "max_drawdown_r": 20.554400000000008,
+  "weeks": 5.298764880952381,
   "best_r": 6.784,
   "worst_r": -1.1429,
   "readiness": {
@@ -38,11 +38,11 @@
    "total_r": 3.3315
   },
   "deviation_reclaim": {
-   "n": 79,
-   "win_rate": 0.2911392405063291,
-   "avg_r": -0.05992911392405064,
-   "profit_factor": 0.9226089088680017,
-   "total_r": -4.734400000000001
+   "n": 81,
+   "win_rate": 0.2839506172839506,
+   "avg_r": -0.08645679012345683,
+   "profit_factor": 0.8896184957978426,
+   "total_r": -7.003000000000004
   },
   "fib_075": {
    "n": 6,
@@ -152,11 +152,11 @@
    "total_r": -1.1699999999999993
   },
   "UNI/USDT": {
-   "n": 6,
-   "win_rate": 0.3333333333333333,
-   "avg_r": -0.08730000000000004,
-   "profit_factor": 0.8832185138117851,
-   "total_r": -0.5238000000000003
+   "n": 8,
+   "win_rate": 0.25,
+   "avg_r": -0.34905,
+   "profit_factor": 0.5865499933371829,
+   "total_r": -2.7924
   },
   "ADA/USDT": {
    "n": 2,
@@ -300,7 +300,7 @@
   }
  },
  "counts": {
-  "CLOSED": 108,
+  "CLOSED": 110,
   "OPEN": 3,
   "WAITING": 1,
   "CANCELLED": 101
@@ -4178,7 +4178,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.3453,
+   "r": 0.0524,
    "fill_time": "2026-12-24 22:15:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -4311,7 +4311,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.6191,
+   "r": 1.0117,
    "fill_time": "2026-12-26 18:00:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -4328,11 +4328,11 @@
    "tp1": 4.36,
    "tp2": 4.343,
    "score": 6.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 0.2388,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
    "fill_time": "2026-12-26 17:15:00+00:00",
-   "exit_time": null,
+   "exit_time": "2026-12-26 22:45:00+00:00",
    "reason": ""
   },
   {
@@ -4346,6 +4346,44 @@
    "stop": 4.527738,
    "tp1": 4.36,
    "tp2": 4.225,
+   "score": 6.0,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1257,
+   "fill_time": "2026-12-26 21:45:00+00:00",
+   "exit_time": "2026-12-26 22:45:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "45d19eab9b5b",
+   "asof": "2026-12-27T01:21:18+00:00",
+   "symbol": "UNI/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 4.482,
+   "stop": 4.576835681529048,
+   "tp1": 4.36,
+   "tp2": 4.225,
+   "score": 7.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.0473,
+   "fill_time": "2026-12-27 01:21:18+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "bd2009471119",
+   "asof": "2026-12-27T01:21:18+00:00",
+   "symbol": "DYM/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.00908,
+   "stop": 0.009351200048560883,
+   "tp1": 0.00854,
+   "tp2": 0.00811,
    "score": 6.0,
    "status": "WAITING",
    "outcome": "",
