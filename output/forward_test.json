@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T16:35:00+00:00",
+ "updated": "2027-01-01T22:40:47+00:00",
  "stats": {
-  "n": 136,
+  "n": 137,
   "status": "UNVERIFIABLE",
-  "wins": 39,
+  "wins": 40,
   "losses": 97,
-  "win_rate": 0.2867647058823529,
-  "avg_r": -0.07646470588235298,
-  "std_r": 1.8609211700433386,
-  "total_r": -10.399200000000004,
-  "profit_factor": 0.9028650476885238,
-  "sqn": -0.4791842113796912,
-  "ci_low": -0.38922714665204416,
-  "ci_high": 0.23629773488733818,
+  "win_rate": 0.291970802919708,
+  "avg_r": -0.053270802919708066,
+  "std_r": 1.873836783265216,
+  "total_r": -7.298100000000005,
+  "profit_factor": 0.9318312374543827,
+  "sqn": -0.33274977188342403,
+  "ci_low": -0.36705245671812814,
+  "ci_high": 0.26051085087871195,
   "max_drawdown_r": 27.7889,
-  "weeks": 5.946855158730159,
+  "weeks": 6.12556712962963,
   "best_r": 6.784,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,11 +31,11 @@
  },
  "by_trigger": {
   "breakout_retest": {
-   "n": 32,
-   "win_rate": 0.28125,
-   "avg_r": -0.05153750000000004,
-   "profit_factor": 0.9371213536523525,
-   "total_r": -1.6492000000000013
+   "n": 33,
+   "win_rate": 0.30303030303030304,
+   "avg_r": 0.04399696969696966,
+   "profit_factor": 1.0553562373466825,
+   "total_r": 1.4518999999999989
   },
   "deviation_reclaim": {
    "n": 97,
@@ -82,11 +82,11 @@
    "total_r": -4.3302
   },
   "DOGE/USDT": {
-   "n": 4,
-   "win_rate": 0.25,
-   "avg_r": -0.6264,
-   "profit_factor": 0.25856660945730015,
-   "total_r": -2.5056
+   "n": 5,
+   "win_rate": 0.4,
+   "avg_r": 0.11910000000000007,
+   "profit_factor": 1.1762147126708884,
+   "total_r": 0.5955000000000004
   },
   "LINK/USDT": {
    "n": 4,
@@ -321,10 +321,10 @@
   }
  },
  "counts": {
-  "CLOSED": 136,
+  "CLOSED": 137,
   "OPEN": 0,
-  "WAITING": 2,
-  "CANCELLED": 115
+  "WAITING": 4,
+  "CANCELLED": 116
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -5109,12 +5109,12 @@
    "tp1": 48611.0,
    "tp2": 47676.34,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "cc589192fb52",
@@ -5128,6 +5128,82 @@
    "tp1": 0.04578,
    "tp2": 0.04538,
    "score": 7.0,
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 3.1011,
+   "fill_time": "2027-01-01 17:00:00+00:00",
+   "exit_time": "2027-01-01 21:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "117cdb95b623",
+   "asof": "2027-01-01T22:38:58+00:00",
+   "symbol": "DOGE/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 0.04566,
+   "stop": 0.04597962,
+   "tp1": 0.04404,
+   "tp2": 0.04388019,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "625fcf02af53",
+   "asof": "2027-01-01T22:38:58+00:00",
+   "symbol": "SOL/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 60.22,
+   "stop": 60.64154,
+   "tp1": 59.695,
+   "tp2": 59.0,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "60bfaa9ba9f2",
+   "asof": "2027-01-01T22:38:58+00:00",
+   "symbol": "LINK/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 7.4,
+   "stop": 7.4518,
+   "tp1": 7.3,
+   "tp2": 7.2446,
+   "score": 8.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "75c1477c471b",
+   "asof": "2027-01-01T22:38:58+00:00",
+   "symbol": "AVAX/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 5.507,
+   "stop": 5.545548999999999,
+   "tp1": 5.453,
+   "tp2": 5.391353,
+   "score": 6.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,
